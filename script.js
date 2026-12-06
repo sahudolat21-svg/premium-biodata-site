@@ -1,0 +1,1 @@
+console.log('Biodata site loaded');
